@@ -1,0 +1,658 @@
+{
+  "hero": {
+    "intro": "Hello! I'm",
+    "title": "Crab Anderson",
+    "content": "Full-Stack Engineer",
+    "links": {
+      "X": "https://x.com/crab85193",
+      "Misskey": "https://misskey.io/@crab_anderson",
+      "GitHub": "https://github.com/crab85193",
+      "Blog": "https://crab-anderson.com/blog/"
+    },
+    "about": [
+      "ELW株式会社でKotlinによるバックエンド開発を担当しています。WebアプリにはTypeScriptとReactを、モバイルアプリにはReact Nativeを使っています。",
+      "副業では、Pythonを用いたデータ収集・集計・通知の自動化に取り組んでいます。",
+      "設計から実装、コードレビューまで、OrcaとCodexを活用しています。"
+    ]
+  },
+  "skills": [
+    {
+      "title": "Backend & data",
+      "items": [
+        {
+          "name": "Kotlin",
+          "icon": "kotlin.svg"
+        },
+        {
+          "name": "Python",
+          "icon": "python.svg"
+        },
+        {
+          "name": "Django",
+          "icon": "django.svg"
+        },
+        {
+          "name": "MySQL",
+          "icon": "mysql.svg"
+        },
+        {
+          "name": "PHP",
+          "icon": "php.svg"
+        },
+        {
+          "name": "Java",
+          "icon": "openjdk.svg"
+        }
+      ]
+    },
+    {
+      "title": "Web foundations",
+      "items": [
+        {
+          "name": "HTML",
+          "icon": "html5.svg"
+        },
+        {
+          "name": "CSS",
+          "icon": "css.svg"
+        },
+        {
+          "name": "JavaScript",
+          "icon": "javascript.svg"
+        },
+        {
+          "name": "TypeScript",
+          "icon": "typescript.svg"
+        },
+        {
+          "name": "Bootstrap",
+          "icon": "bootstrap.svg"
+        },
+        {
+          "name": "jQuery",
+          "icon": "jquery.svg"
+        }
+      ]
+    },
+    {
+      "title": "Web, mobile & desktop",
+      "items": [
+        {
+          "name": "React",
+          "icon": "react.svg"
+        },
+        {
+          "name": "Vue",
+          "icon": "vuedotjs.svg"
+        },
+        {
+          "name": "React Native",
+          "icon": "react.svg"
+        },
+        {
+          "name": "Expo",
+          "icon": "expo.svg"
+        },
+        {
+          "name": "Qt",
+          "icon": "qt.svg"
+        },
+        {
+          "name": "PyQt",
+          "icon": "qt.svg"
+        },
+        {
+          "name": "Swift",
+          "icon": "swift.svg"
+        },
+        {
+          "name": "SwiftUI",
+          "icon": "swift.svg"
+        },
+        {
+          "name": "Kivy",
+          "icon": "kivy.png"
+        }
+      ]
+    },
+    {
+      "title": "Automation & integrations",
+      "items": [
+        {
+          "name": "Selenium",
+          "icon": "selenium.svg"
+        },
+        {
+          "name": "Scrapling",
+          "icon": "scrapling.png"
+        },
+        {
+          "name": "OpenCV",
+          "icon": "opencv.svg"
+        },
+        {
+          "name": "Twilio",
+          "icon": "twilio.svg"
+        },
+        {
+          "name": "Google Apps Script",
+          "icon": "googleappsscript.svg"
+        }
+      ]
+    },
+    {
+      "title": "Infrastructure & delivery",
+      "items": [
+        {
+          "name": "Docker",
+          "icon": "docker.svg"
+        },
+        {
+          "name": "Linux",
+          "icon": "linux.svg"
+        },
+        {
+          "name": "Ubuntu",
+          "icon": "ubuntu.svg"
+        },
+        {
+          "name": "Nginx",
+          "icon": "nginx.svg"
+        },
+        {
+          "name": "GitHub Actions",
+          "icon": "githubactions.svg"
+        }
+      ]
+    },
+    {
+      "title": "Developer tools",
+      "items": [
+        {
+          "name": "Git",
+          "icon": "git.svg"
+        },
+        {
+          "name": "GitHub",
+          "icon": "github.svg"
+        },
+        {
+          "name": "Postman",
+          "icon": "postman.svg"
+        },
+        {
+          "name": "Sentry",
+          "icon": "sentry.svg"
+        },
+        {
+          "name": "Vim",
+          "icon": "vim.svg"
+        }
+      ]
+    },
+    {
+      "title": "Systems & hardware",
+      "items": [
+        {
+          "name": "C",
+          "icon": "c.svg"
+        },
+        {
+          "name": "C++",
+          "icon": "cplusplus.svg"
+        },
+        {
+          "name": "Arduino",
+          "icon": "arduino.svg"
+        },
+        {
+          "name": "Raspberry Pi",
+          "icon": "raspberrypi.svg"
+        }
+      ]
+    },
+    {
+      "title": "Cloud & infrastructure",
+      "items": [
+        {
+          "name": "AWS",
+          "icon": "amazonwebservices.svg"
+        },
+        {
+          "name": "Terraform",
+          "icon": "terraform.svg"
+        }
+      ]
+    },
+    {
+      "title": "Team collaboration",
+      "items": [
+        {
+          "name": "Linear",
+          "icon": "linear.svg"
+        },
+        {
+          "name": "Slack",
+          "icon": "slack.svg"
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "title": "Contact",
+    "content": "開発のご相談・お問い合わせ",
+    "email": "crab85193@gmail.com"
+  },
+  "experience": [
+    {
+      "year": 2018,
+      "events": [
+        {
+          "month": 4,
+          "title": "ITシステム科に入学",
+          "content": "ICT部に所属し、ロボットの走行制御を通じて組み込みプログラミングを学びました。",
+          "id": "education",
+          "sprite": "robot",
+          "organization": "mirai"
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "events": [
+        {
+          "id": "award-1",
+          "month": 9,
+          "title": "プライマリークラス総合優勝",
+          "content": "チーム「ぶんげ～the 2nd～」でデベロッパー部門に出場し、全国大会への出場権を獲得しました。",
+          "sprite": "trophy",
+          "organization": "etOkinawa"
+        },
+        {
+          "month": 11,
+          "title": "全国大会に出場",
+          "sprite": "robot",
+          "content": "沖縄地区代表として、パシフィコ横浜で開催されたプライマリークラスの競技に臨みました。",
+          "organization": "etJapan"
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "events": [
+        {
+          "month": 3,
+          "title": "ITシステム科を卒業",
+          "sprite": "book",
+          "content": "当初は就職を考えていましたが、コンピュータの仕組みをより深く学ぶため、大学進学を選びました。",
+          "organization": "mirai",
+          "gpa": "4.3 / 5.0"
+        },
+        {
+          "month": 4,
+          "title": "入学",
+          "content": "情報工学を専攻し、機械学習とコンピュータ工学を中心に学びました。",
+          "id": "university",
+          "sprite": "book",
+          "organization": "ryukyu"
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "events": [
+        {
+          "month": 7,
+          "title": "研究助手として勤務開始",
+          "content": "大学2年の夏、友人の紹介で研究室に加わりました。レーザー実験に使うソフトウェアや、計測機器NI 6212を操作するアプリの開発を担当しました。",
+          "id": "job-1",
+          "sprite": "scope",
+          "organization": "oist"
+        },
+        {
+          "month": 9,
+          "title": "実行委員として参加",
+          "content": "広報として、SNSでの情報発信や協賛企業・教育機関へのポスター配布を担当しました。",
+          "id": "job-3",
+          "sprite": "horn",
+          "organization": "leapday"
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "events": [
+        {
+          "month": 4,
+          "title": "外部顧問・外部講師に就任",
+          "content": "学校からの依頼を受け、ETロボコンに出場する生徒の技術指導を始めました。",
+          "id": "job-2",
+          "sprite": "robot",
+          "organization": "ict"
+        },
+        {
+          "month": 5,
+          "title": "エンジニアとして入社",
+          "content": "幼なじみの紹介で入社し、大学の授業やOISTでの勤務と並行して、沖縄県内の中小企業向けにシステムを開発しました。",
+          "id": "job-0",
+          "sprite": "briefcase",
+          "organization": "gestalt"
+        },
+        {
+          "month": 7,
+          "title": "CTOに就任",
+          "content": "WebシステムとiOS・Androidアプリの設計・開発を担当し、社内のIT資産も管理しました。",
+          "sprite": "briefcase",
+          "organization": "gestalt"
+        },
+        {
+          "month": 10,
+          "title": "Body Sharing Labに配属",
+          "content": "ウェアラブル機器の電力をどう確保するかに着目し、身の回りのエネルギーを電力に変える技術を研究テーマに選びました。",
+          "sprite": "book",
+          "organization": "ryukyu"
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "events": [
+        {
+          "month": 3,
+          "title": "外部顧問・外部講師としての活動を終了",
+          "content": "1年間にわたり、C/C++による走行制御と、モデル図を使ってチーム内で設計を共有する方法を指導しました。",
+          "sprite": "robot",
+          "organization": "ict"
+        },
+        {
+          "month": 3,
+          "title": "実行委員としての活動を終了",
+          "content": "約1年半にわたり広報を担当し、イベント当日は現場の指揮も執りました。",
+          "sprite": "horn",
+          "organization": "leapday"
+        },
+        {
+          "month": 7,
+          "title": "業務執行役員に就任",
+          "content": "2024年11月の退職まで、CTOと業務執行役員を兼任しました。",
+          "sprite": "briefcase",
+          "organization": "gestalt"
+        },
+        {
+          "month": 11,
+          "title": "退職",
+          "content": "退職後も、琉球大学での卒業研究とOISTでの実験用ソフトウェア開発を続けました。",
+          "sprite": "briefcase",
+          "organization": "gestalt"
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "events": [
+        {
+          "month": 3,
+          "title": "卒業",
+          "content": "卒業研究では、複数のエネルギー源を組み合わせて発電する「ウェアラブル複合エネルギーハーベスティング」に取り組みました。",
+          "sprite": "book",
+          "organization": "ryukyu",
+          "degree": "学士（工学）",
+          "gpa": "3.46 / 4.0"
+        },
+        {
+          "month": 3,
+          "title": "研究助手としての勤務を終了",
+          "content": "約2年8か月の在籍期間中、実験用ソフトウェアのほか、ユニット内の備品を管理するアプリも開発しました。",
+          "sprite": "scope",
+          "organization": "oist"
+        },
+        {
+          "month": 4,
+          "title": "バックエンドエンジニアとして入社（現職）",
+          "content": "Kotlinを用いた業務システムのバックエンド開発に従事。APIやデータベースの設計・実装、クエリの最適化などを担当しています。\n\n現在はTypeScript・ReactによるWebフロントエンド開発、React Nativeによるモバイルアプリ開発にも携わっています。",
+          "id": "job-5",
+          "sprite": "computer",
+          "organization": "elw"
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "art": "bank",
+      "title": "SimpleBank",
+      "content": "ETHの入出金と残高照会を実装した学習用スマートコントラクトです。Foundryで入金額を変えながら残高の更新を検証し、残高を超える出金が拒否されることも確認しました。",
+      "badges": [
+        {
+          "name": "Solidity",
+          "icon": "solidity.svg"
+        },
+        {
+          "name": "Foundry",
+          "icon": "foundry.svg"
+        }
+      ],
+      "links": [
+        {
+          "name": "GitHub",
+          "icon": "skills/github.svg",
+          "url": "https://github.com/crab85193/solidity-simple-bank"
+        }
+      ],
+      "started": "2025-08"
+    },
+    {
+      "title": "Tely",
+      "content": "店舗への予約電話を代行するサービスです。私は店舗一覧の多言語対応と、店舗側が電話に出た後にボタンを押さなかった場合の処理を実装しました。",
+      "badges": [
+        {
+          "name": "Python",
+          "icon": "python.svg"
+        },
+        {
+          "name": "Django",
+          "icon": "django.svg"
+        },
+        {
+          "name": "Twilio",
+          "icon": "twilio.svg"
+        },
+        {
+          "name": "Docker",
+          "icon": "docker.svg"
+        },
+        {
+          "name": "Google Places API",
+          "icon": "googlemaps.svg"
+        },
+        {
+          "name": "Sentry",
+          "icon": "sentry.svg"
+        }
+      ],
+      "links": [
+        {
+          "name": "GitHub",
+          "icon": "skills/github.svg",
+          "url": "https://github.com/crab85193/Tely"
+        },
+        {
+          "name": "YouTube 解説動画",
+          "icon": "youtube.svg",
+          "url": "https://youtu.be/bjTAzeq0Od0?si=EHZHyz2zRhe-bHsl"
+        }
+      ],
+      "art": "tely",
+      "started": "2023-10"
+    },
+    {
+      "title": "就活情報管理アプリ",
+      "content": "企業ごとにインターンの日程や選考のメモを管理できるiOSアプリです。大学の授業でSwiftUIとRealmSwiftを用いて開発しました。",
+      "badges": [
+        {
+          "name": "Swift",
+          "icon": "swift.svg"
+        },
+        {
+          "name": "SwiftUI",
+          "icon": "swift.svg"
+        },
+        {
+          "name": "RealmSwift",
+          "icon": "realmswift.svg"
+        }
+      ],
+      "links": [
+        {
+          "name": "GitHub",
+          "icon": "skills/github.svg",
+          "url": "https://github.com/crab85193/job-hunting-support"
+        }
+      ],
+      "art": "job",
+      "started": "2023-06"
+    },
+    {
+      "title": "眠眠突破",
+      "content": "カメラ映像から目を閉じた状態や頭が下がった状態を検知し、一定時間続くとブザーで警告する車載システムです。私はカメラ処理やブザー制御、IFTTTとの連携を担当しました。",
+      "badges": [
+        {
+          "name": "Raspberry Pi",
+          "icon": "raspberrypi.svg"
+        },
+        {
+          "name": "Python",
+          "icon": "python.svg"
+        },
+        {
+          "name": "NumPy",
+          "icon": "numpy.svg"
+        },
+        {
+          "name": "OBD",
+          "icon": "obd.svg"
+        },
+        {
+          "name": "OpenCV",
+          "icon": "opencv.svg"
+        },
+        {
+          "name": "IFTTT",
+          "icon": "ifttt.svg"
+        }
+      ],
+      "links": [
+        {
+          "name": "GitHub",
+          "icon": "skills/github.svg",
+          "url": "https://github.com/Team-ieB2/SleepBreakthrough"
+        }
+      ],
+      "art": "driver",
+      "started": "2022-12"
+    },
+    {
+      "art": "calendar",
+      "title": "大学生リマインダー",
+      "content": "大学の授業で試作した出欠・課題管理アプリです。課題の着手予定日と提出期限を別々に管理できるよう設計しました。",
+      "badges": [
+        {
+          "name": "Python",
+          "icon": "python.svg"
+        },
+        {
+          "name": "Kivy",
+          "icon": "kivy.png"
+        }
+      ],
+      "links": [
+        {
+          "name": "GitHub",
+          "icon": "skills/github.svg",
+          "url": "https://github.com/crab85193/university-student-reminder"
+        }
+      ],
+      "started": "2022-07"
+    }
+  ],
+  "achievements": [
+    {
+      "title": "ITパスポート試験 合格",
+      "content": "経営戦略やプロジェクト管理、情報セキュリティなど、企業でITを活用するための基礎を学びました。",
+      "url": "https://www3.jitec.ipa.go.jp/JitesCbt/index.html",
+      "id": "award-0",
+      "date": "2019",
+      "sprite": "certificate"
+    },
+    {
+      "title": "Cisco Networking Academy ネットワーク基礎2講座修了",
+      "content": "「Introduction to Networks」と「Routing and Switching Essentials」でルーターとスイッチの設定方法を学びました。",
+      "url": "https://www.netacad.com/",
+      "id": "award-2",
+      "date": "2019–20",
+      "sprite": "network"
+    },
+    {
+      "title": "Cisco Introduction to Cyber Security 修了",
+      "content": "サイバー攻撃の代表的な手法と、個人情報や組織のネットワークを守るための対策を学びました。",
+      "url": "https://www.netacad.com/courses/cybersecurity/introduction-cybersecurity",
+      "id": "award-3",
+      "date": "2021",
+      "sprite": "shield"
+    },
+    {
+      "title": "Web×IoT メイカーズチャレンジ PLUS 沖縄大会 出場",
+      "content": "大学の友人4人とチーム「ieB2」を組み、沖縄の交通課題をテーマに「眠眠突破」を開発しました。",
+      "url": "https://webiotmakers.github.io/gallery/?location=%E6%B2%96%E7%B8%84&year=2022",
+      "id": "award-4",
+      "date": "2022",
+      "sprite": "car"
+    },
+    {
+      "title": "enPiT BizSysD 最優秀賞",
+      "content": "チーム「株式会社カルテット」で「Tely」を発表し、最優秀賞を受賞しました。",
+      "url": "https://bizsysd.enpit.jp/",
+      "id": "award-5",
+      "date": "2023",
+      "sprite": "trophy"
+    }
+  ],
+  "organizations": {
+    "mirai": {
+      "name": "沖縄県立美来工科高等学校",
+      "url": "https://www.mirai-th.open.ed.jp/"
+    },
+    "etOkinawa": {
+      "name": "ETロボコン2019 沖縄地区大会",
+      "url": "https://www.etrobo.jp/%e3%80%90%e6%b2%96%e7%b8%84%e5%9c%b0%e5%8c%ba%e3%80%91%e6%b2%96%e7%b8%84%e5%9c%b0%e5%8c%ba%e5%a4%a7%e4%bc%9a%e9%96%8b%e5%82%ac%e3%82%92%e9%96%8b%e5%82%ac%e3%81%97%e3%81%be%e3%81%97%e3%81%9f%ef%bc%889/"
+    },
+    "etJapan": {
+      "name": "ETロボコン2019 チャンピオンシップ大会",
+      "url": "https://www.etrobo.jp/2019cs-list-teams/"
+    },
+    "ryukyu": {
+      "name": "琉球大学工学部工学科知能情報コース",
+      "url": "https://ie.u-ryukyu.ac.jp/"
+    },
+    "oist": {
+      "name": "沖縄科学技術大学院大学（OIST） 量子情報物理実験ユニット",
+      "url": "https://www.oist.jp/ja/research/research-units/equip"
+    },
+    "leapday": {
+      "name": "LEAPDAY",
+      "url": "https://www.leapday.jp/"
+    },
+    "ict": {
+      "name": "沖縄県立美来工科高等学校 ICT部",
+      "url": "https://www.mirai-th.open.ed.jp/"
+    },
+    "gestalt": {
+      "name": "合同会社ゲシュタルト",
+      "url": "https://gestalt-ryukyu.jp/"
+    },
+    "elw": {
+      "name": "ELW株式会社",
+      "url": "https://elw.co.jp/"
+    }
+  }
+}

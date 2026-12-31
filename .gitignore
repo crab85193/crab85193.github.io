@@ -1,5 +1,16 @@
 .DS_Store
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
 
-netlify.toml
-
-.hugo_build.lock
+# Local design tools, working notes and caches
+/.codex/
+/.impeccable/
+/DESIGN.md
+/PRODUCT.md
+__pycache__/
+*.pyc
+.env*
+!.env.example

@@ -1,36 +1,46 @@
-name: gh-pages
-
+name: Portfolio
 on:
   push:
-    branches:
-      - main  # Set a branch to deploy
-
+    branches: [main]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
-          submodules: true  # Fetch Hugo themes (true OR recursive)
-          fetch-depth: 0    # Fetch all history for .GitInfo and .Lastmod
-
-      - name: Setup Hugo
-        uses: peaceiris/actions-hugo@v2
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npm run typecheck
+      - run: test -f out/index.html && test -f out/CNAME && test -f out/.nojekyll && test -d out/_next
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'push'
         with:
-          hugo-version: 'latest'
-          extended: true
-
-      - name: Build
-        # working-directory: docs # docs以下にsiteをおいた場合
-        run: hugo --minify
-
-      - name: Deploy
-        uses: JamesIves/github-pages-deploy-action@4.1.4
+          name: portfolio
+          path: out/
+          include-hidden-files: true
+  publish:
+    if: github.event_name == 'push'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency: portfolio-publication
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
         with:
-            ACCESS_TOKEN: ${{ secrets.ACCESS_TOKEN }}
-            base_branch: main
-            branch: gh-pages
-            folder: public
-            clean: true
-            single-commit: true
+          name: portfolio
+          path: out/
+      - uses: JamesIves/github-pages-deploy-action@v4
+        with:
+          token: ${{ secrets.ACCESS_TOKEN }}
+          branch: gh-pages
+          folder: out
+          clean: true

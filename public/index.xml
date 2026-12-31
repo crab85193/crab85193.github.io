@@ -1,12 +1,13 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
   <channel>
-    <title>Hello! I&#39;m CrabAnderson!!</title>
-    <link>http://localhost:1313/</link>
-    <description>Recent content on Hello! I&#39;m CrabAnderson!!</description>
-    <generator>Hugo</generator>
-    <language>ja-JP</language>
-    <lastBuildDate></lastBuildDate>
-    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <title>Crab Anderson</title>
+    <link>https://crab-anderson.com/blog/</link>
+    <description>ブログの更新情報</description>
+    <item>
+      <title>ブログのRSSフィードが移転しました</title>
+      <link>https://crab-anderson.com/blog/index.xml</link>
+      <description>新しい購読先は https://crab-anderson.com/blog/index.xml です。</description>
+    </item>
   </channel>
 </rss>
