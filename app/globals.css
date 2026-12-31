@@ -620,19 +620,17 @@ dl > div + div {
     width: 94%;
   }
   .intro {
-    display: block;
+    grid-template-columns: clamp(72px, 21vw, 104px) minmax(0, 1fr);
+    gap: 0 clamp(12px, 3.6vw, 20px);
     padding: 22px 20px;
     font-size: 15px;
   }
-  .portrait {
-    width: 104px;
-    float: left;
-    margin: 3px 20px 10px 0;
+  .intro > div:last-child {
+    display: contents;
   }
-  .intro:after {
-    content: "";
-    display: block;
-    clear: both;
+  .intro p + p {
+    grid-column: 1 / -1;
+    margin-top: 10px;
   }
   h1 {
     margin: 14px 4px 16px;
@@ -798,10 +796,6 @@ dl > div + div {
 }
 
 @media (max-width: 400px) {
-  .portrait {
-    width: 80px;
-    margin-right: 14px;
-  }
   .intro {
     padding: 18px 14px 22px;
   }
