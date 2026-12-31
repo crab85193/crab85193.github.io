@@ -37,4 +37,4 @@ python3 -m http.server 4173 --bind 127.0.0.1 --directory out
 
 ## 公開
 
-PRではビルドと型チェックを行い、mainへのpush時のみ既存のACCESS_TOKENシークレットを使ってgh-pagesへ配信します。Pagesの公開元はgh-pagesのルート、カスタムドメインはcrab-anderson.comです。ブログは別サイトとして管理し、/blog/へリンクしています。
+PRではビルドと型チェックを行い、mainへのpush時にのみ、GitHub Actionsから `out/` をGitHub Pagesに直接公開します。Pagesの公開元は「GitHub Actions」、カスタムドメインは `crab-anderson.com` です。公開ジョブには `pages: write` と `id-token: write` を付与し、個人用アクセストークンは使用しません。ブログは別サイトとして管理し、`/blog/` へリンクしています。

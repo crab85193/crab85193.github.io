@@ -10,8 +10,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
         with:
           node-version: 24
           cache: npm
@@ -19,28 +19,22 @@ jobs:
       - run: npm run build
       - run: npm run typecheck
       - run: test -f out/index.html && test -f out/CNAME && test -f out/.nojekyll && test -d out/_next
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-pages-artifact@v4
         if: github.event_name == 'push'
         with:
-          name: portfolio
           path: out/
-          include-hidden-files: true
   publish:
     if: github.event_name == 'push'
     needs: build
     runs-on: ubuntu-latest
     permissions:
-      contents: write
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     concurrency: portfolio-publication
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
-        with:
-          name: portfolio
-          path: out/
-      - uses: JamesIves/github-pages-deploy-action@v4
-        with:
-          token: ${{ secrets.ACCESS_TOKEN }}
-          branch: gh-pages
-          folder: out
-          clean: true
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
