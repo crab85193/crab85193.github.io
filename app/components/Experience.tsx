@@ -1,3 +1,4 @@
+import HeadingText from "./HeadingText";
 import { Sprite } from "../illustrations/Sprites";
 import { pixels } from "../illustrations/Pixels";
 import data from "../profile.json";
@@ -31,9 +32,9 @@ export default function Experience() {
                   </div>
                   <h4>
                     <a className="organization" href={org.url}>
-                      {org.name}
+                      <HeadingText>{org.name}</HeadingText>
                     </a>
-                    {event.title}
+                    <HeadingText>{event.title}</HeadingText>
                   </h4>
                   {event.content &&
                     event.content

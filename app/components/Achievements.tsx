@@ -1,3 +1,4 @@
+import HeadingText from "./HeadingText";
 import { Sprite } from "../illustrations/Sprites";
 import data from "../profile.json";
 const { achievements } = data;
@@ -16,7 +17,7 @@ export default function Achievements() {
           </div>
           <div>
             <h3>
-              <a href={e.url}>{e.title}</a>
+              <a href={e.url}><HeadingText>{e.title}</HeadingText></a>
             </h3>
             <p>{e.content}</p>
           </div>

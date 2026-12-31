@@ -616,6 +616,21 @@ dl > div + div {
 }
 
 @media (max-width: 760px) {
+  .phrase {
+    word-break: keep-all;
+    display: inline-block;
+    max-width: 100%;
+    vertical-align: baseline;
+  }
+
+  .folio a .phrase {
+    text-decoration: inherit;
+  }
+  .intro p,
+  .folio article p:not(.stack) {
+    text-wrap: pretty;
+    text-align: left;
+  }
   .sky {
     width: 94%;
   }
@@ -722,6 +737,11 @@ dl > div + div {
   #achievements h3 {
     font-size: 16px;
   }
+  #award-3 h3 {
+    font-family: Arial, sans-serif;
+    font-size: clamp(14px, 3.9vw, 16px);
+    letter-spacing: -0.02em;
+  }
   .folio article + article {
     margin-top: 24px;
     padding-top: 24px;
@@ -790,6 +810,9 @@ dl > div + div {
 }
 
 @media (max-width: 350px) {
+  #award-3 h3 {
+    letter-spacing: -0.045em;
+  }
   nav {
     letter-spacing: -0.03em;
   }
