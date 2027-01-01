@@ -218,7 +218,6 @@ h1 svg {
   background: url(/images/crab.jpg) center/cover;
 }
 .intro p {
-  text-wrap: pretty;
   line-height: 1.65;
 }
 .intro p + p {
@@ -452,7 +451,6 @@ dl > div + div {
   color: #444;
   line-height: 1.65;
   margin-bottom: 3px;
-  text-wrap: pretty;
 }
 #experience .education-meta {
   display: flex;
@@ -628,7 +626,6 @@ dl > div + div {
   }
   .intro p,
   .folio article p:not(.stack) {
-    text-wrap: pretty;
     text-align: left;
   }
   .sky {
